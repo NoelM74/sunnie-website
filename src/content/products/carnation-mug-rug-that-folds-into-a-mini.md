@@ -1,6 +1,6 @@
 ---
 name: "Fold & Bloom: crochet carnation bouquet mug rugs"
-seoTitle: "Crochet carnation mug rug that folds into a mini bouquet, handmade coaster"
+seoTitle: "Crochet carnation coasters that fold into a mini bouquet, set of 2 mug rugs"
 category: "coasters"
 price: 24.95
 inStock: true

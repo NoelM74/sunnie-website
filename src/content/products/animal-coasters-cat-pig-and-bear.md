@@ -1,6 +1,6 @@
 ---
 name: "The Fruit Bellies: crochet animal coasters with fruit"
-seoTitle: "Crochet Animal Coasters Set of 3 Pig Bear Cat Fruit Design Handmade Drink Mats"
+seoTitle: "Crochet Animal Coaster with Fruit Belly: Cat, Pig or Bear, Handmade, 15 cm"
 category: "coasters"
 price: 19.95
 inStock: true
@@ -13,7 +13,7 @@ images: [{"src":"../../assets/products/animal-coasters-cat-pig-and-bear/animal-c
 faq: [{"q":"Can I buy just one?","a":"Yes. Pick one animal, two, or the whole set of three. Two or more ship free."},{"q":"How do I wash them?","a":"Hand wash in cool or lukewarm water below 40°C and lay flat to dry."}]
 ---
 
-Mug rings don't come out of a wooden table. These three little animals make sure you never get one.
+Mug rings don't come out of a wooden table. These little animals make sure you never get one.
 
 Each coaster is 3.5 cm of thick, soft crochet, so a hot mug or a cold glass never touches the wood. They're 15 cm across, big enough for a large mug or a candle, and each one has a fruit belly: a pig with watermelon, a bear with an orange slice and a cat with kiwi.
 

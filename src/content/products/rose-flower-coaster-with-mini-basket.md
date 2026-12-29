@@ -1,6 +1,6 @@
 ---
 name: "Potted Roses: crochet rose coasters with mini baskets"
-seoTitle: "Crochet rose flower coaster with mini basket, 12 roses handmade mug rug"
+seoTitle: "Crochet rose flower coasters with mini baskets, set of 2 handmade mug rugs"
 category: "coasters"
 price: 29.95
 inStock: true

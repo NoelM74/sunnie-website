@@ -1,6 +1,6 @@
 ---
 name: "Mandala Blooms: crochet flower coasters with mini basket"
-seoTitle: "Crochet Flower Mandala Coaster Cottagecore Kitchen Decor Granny Chic Mug Rug 8 Colors"
+seoTitle: "Crochet Flower Mandala Coasters, Set of 4 with Mini Basket, Cottagecore Mug Rugs"
 category: "coasters"
 price: 24.95
 inStock: true

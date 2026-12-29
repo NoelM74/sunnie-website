@@ -382,7 +382,8 @@ const config = {
     'use strict';
     var C = JSON.parse(document.getElementById('lander-config').textContent);
     var d = document.documentElement;
-    var state = { qty: C.start, picks: C.defaults.slice() };
+    // Google Shopping links carry ?pack=1: open on the single piece, the price the listing showed.
+    var state = { qty: /[?&]pack=1(?:&|$)/.test(location.search) ? 1 : C.start, picks: C.defaults.slice() };
     var $ = function (id) { return document.getElementById(id); };
     var offers = [].slice.call(document.querySelectorAll('.l-offer'));
     var rows = [].slice.call(document.querySelectorAll('.l-pick-row'));

@@ -10,4 +10,4 @@ export const prerender = true;
  * shipping with delivery times, the same as the product pages' structured data. */
 export const EURO_COUNTRIES = COUNTRY_CODES.filter((c) => c !== 'GB' && c !== 'US');
 export const GET: APIRoute = () =>
-  productFeedCsv(['identifier_exists', 'shipping'], (cents) => ['no', shippingFeedValue(cents, 'EUR', EURO_COUNTRIES)]);
+  productFeedCsv(['identifier_exists', 'shipping'], (cents) => ['no', shippingFeedValue(cents, 'EUR', EURO_COUNTRIES)], 'EUR', { lang: 'en' });
