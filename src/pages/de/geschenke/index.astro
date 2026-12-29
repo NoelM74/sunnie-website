@@ -12,7 +12,7 @@ const crumbs = [{ name: 'Startseite', path: '/de/' }, { name: 'Geschenkideen', p
 const faq = [
   { q: 'Sind die Geschenke wirklich handgemacht?', a: 'Ja. Jedes Stück im Shop wird von Hui von Hand gehäkelt, Masche für Masche, und auf Bestellung gemacht. Deshalb gleicht keins genau dem anderen.' },
   { q: 'Kann ich das Geschenk direkt an die beschenkte Person schicken?', a: 'Ja. Gib an der Kasse einfach ihre Adresse ein, und wir schicken es ihr mit Sendungsverfolgung.' },
-  { q: 'Wie lange dauert die Lieferung nach Deutschland?', a: 'Jedes Stück wird innerhalb von 3–5 Tagen verschickt. Danach dauert die Lieferung in die EU 6 bis 14 Werktage. Für Weihnachten bestellst du am besten bis zum 1. Dezember.' },
+  { q: 'Wie lange dauert die Lieferung nach Deutschland?', a: 'Jedes Stück wird innerhalb von 3–5 Tagen verschickt. Danach dauert die Lieferung in die EU 6 bis 14 Werktage.' },
   { q: 'Fallen Zoll oder Einfuhrabgaben an?', a: 'Nein. Bei Lieferung in die EU, nach Großbritannien oder in die USA zahlst du keine Einfuhrabgaben.' },
 ];
 ---
@@ -20,7 +20,7 @@ const faq = [
   lang="de"
   alternates={[{ lang: 'en', href: '/gifts/' }, { lang: 'de', href: '/de/geschenke/' }]}
   title={pageTitle('Handgemachte Geschenke: gehäkelte Geschenkideen')}
-  description="Handgemachte Geschenke, von Hand gehäkelt: Weihnachtsgeschenke, Geschenke für Tierfans, Untersetzer-Sets und Geschenke unter 40 €. Ohne Einfuhrabgaben."
+  description="Handgemachte Geschenke, von Hand gehäkelt: Geschenke für Tierfans, zum Muttertag, Untersetzer-Sets und Geschenke unter 40 €. Ohne Einfuhrabgaben."
   jsonLd={[breadcrumbJsonLd(crumbs), itemListJsonLd('Handgemachte Geschenke', guides.map((g) => `/de/geschenke/${g.slug}/`)), faqJsonLd(faq)!]}
 >
   <div class="container narrow prose">

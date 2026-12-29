@@ -9,14 +9,14 @@ const crumbs = [{ name: 'Home', path: '/' }, { name: 'Gift guides', path: '/gift
 const faq = [
   { q: 'Are the gifts really handmade?', a: 'Yes. Every piece in the shop is crocheted by hand by Hui, stitch by stitch, and made to order, so no two are exactly alike.' },
   { q: 'Can I send a gift straight to the person?', a: 'Yes. Enter their address at checkout and we ship it to them with tracking.' },
-  { q: 'Will it arrive in time for Christmas?', a: 'Every piece ships within 3 to 5 days. Delivery then takes 5 to 8 working days to the UK, 6 to 12 to the US and Canada, 6 to 14 to the EU and 7 to 12 to Ireland. To be safe, order by 1 December.' },
+  { q: 'How long does delivery take?', a: 'Every piece ships within 3 to 5 days. Delivery then takes 5 to 8 working days to the UK, 6 to 12 to the US and Canada, 6 to 14 to the EU and 7 to 12 to Ireland.' },
   { q: 'Will they have to pay import charges?', a: 'No. There are no import charges to pay on delivery to the EU, the UK or the US.' },
 ];
 ---
 <BaseLayout
   alternates={[{ lang: 'en', href: '/gifts/' }, { lang: 'de', href: '/de/geschenke/' }]}
   title={pageTitle('Handmade gifts: crochet gift ideas')}
-  description="Handmade gifts, crocheted by hand: Christmas gifts, gifts for frog, dog and cat lovers, coaster sets and gifts under €40. No import fees to the EU, UK or US."
+  description="Handmade gifts, crocheted by hand: gifts for frog, dog and cat lovers, Mother’s Day, coaster sets and gifts under €40. No import fees to the EU, UK or US."
   jsonLd={[breadcrumbJsonLd(crumbs), itemListJsonLd('Handmade gifts', GIFT_GUIDES.map((g) => `/gifts/${g.slug}/`)), faqJsonLd(faq)!]}
 >
   <div class="container narrow prose">
